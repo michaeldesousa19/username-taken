@@ -1,0 +1,5 @@
+# Cole proxies aqui (um por linha)
+# Formatos aceitos:
+#   ip:port
+#   user:pass@ip:port
+#   http://ip:port

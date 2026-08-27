@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Runtime data (generated during scans)
+data/taken_cache.txt
+data/config.json
+results/hits.txt
+logs/*
+!logs/.gitkeep
+results/*
+!results/.gitkeep
+
+# Editor
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+desktop.ini
